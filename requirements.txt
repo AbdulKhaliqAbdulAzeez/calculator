@@ -7,6 +7,7 @@ mccabe==0.7.0
 packaging==25.0
 platformdirs==4.4.0
 pluggy==1.6.0
+-e git+ssh://git@github.com/AbdulKhaliqAbdulAzeez/calculator.git@a431f6e5dc81ef1e204391490081dcb23411a847#egg=project1
 Pygments==2.19.2
 pylint==3.3.8
 pytest==8.4.2
